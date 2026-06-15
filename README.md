@@ -1,3 +1,3 @@
 # project-idea-generator
 
-Initial repository setup.
+Complete project details.
